@@ -1,0 +1,15 @@
+{
+  "outline_episodes": 10,
+  "script_episodes": 3,
+  "max_line_characters": 36,
+  "review_phrases": [
+    "你听我解释",
+    "你们听我解释",
+    "其实事情是这样的",
+    "这就意味着",
+    "我之所以这么做",
+    "你要明白",
+    "现在我终于明白了",
+    "由此可见"
+  ]
+}
